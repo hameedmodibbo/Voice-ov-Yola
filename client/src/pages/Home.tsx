@@ -3,6 +3,8 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Bio } from "@/components/sections/Bio";
 import { Discography } from "@/components/sections/Discography";
+import { UpcomingShows } from "@/components/sections/UpcomingShows";
+import { BookingCTA } from "@/components/sections/BookingCTA";
 import { motion } from "framer-motion";
 
 export default function Home() {
@@ -17,7 +19,9 @@ export default function Home() {
       <main>
         <Hero />
         <Bio />
+        <UpcomingShows />
         <Discography />
+        <BookingCTA />
       </main>
       <Footer />
     </motion.div>
