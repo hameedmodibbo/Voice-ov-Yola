@@ -34,7 +34,6 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/60 to-black pointer-events-none" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,black_100%)] pointer-events-none opacity-80" />
       </div>
-
       {/* Content */}
       <motion.div 
         className="relative z-10 text-center px-6 max-w-4xl mx-auto mt-20"
@@ -51,7 +50,7 @@ export function Hero() {
         
         <motion.h1 
           variants={itemVariants}
-          className="text-5xl md:text-7xl lg:text-8xl font-display text-white mb-8 leading-tight text-glow"
+          className="text-5xl md:text-7xl lg:text-8xl font-display mb-8 leading-tight text-glow font-semibold"
         >
           Voice ov Yola
         </motion.h1>
@@ -72,7 +71,6 @@ export function Hero() {
           </Link>
         </motion.div>
       </motion.div>
-      
       {/* Scroll indicator */}
       <motion.div 
         className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
