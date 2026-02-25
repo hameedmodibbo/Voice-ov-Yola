@@ -1,0 +1,26 @@
+Role: Lead Full-Stack Engineer & UI/UX Designer.
+Project: Official Artist Website for "Voice ov Yola" (Luxury Minimalist Branding).
+1. Core Tech Stack & Standards:
+Framework: Next.js 14+ (App Router) with React.
+Styling: Tailwind CSS. Use a strict Dark Mode palette: Background #000000, Cards #0A0A0A, Accents #D4AF37 (Gold) or #FFFFFF.
+Animation Engine: Framer Motion. (Mandatory: Use AnimatePresence for modals and whileInView for scroll reveals).
+Icons: lucide-react for UI; custom SVGs for Audiomack and Boomplay.
+2. Low-Level Architecture & Components:
+Data Layer: Create src/lib/constants.js. Export a PROJECTS array containing objects with: id, title, releaseDate, coverImg, description, and a links object containing: spotify, apple, youtube, yt_video, audiomack, boomplay.
+Navigation: A sticky, transparent <Navbar /> that blurs on scroll (backdrop-blur-md). Links: Home, About, Music, Gallery.
+Hero Component: Full viewport height (h-screen). Background image with a CSS linear gradient overlay (to-bottom, transparent, black). Main CTA: "Stream Latest Release".
+Bio Section: A two-column grid. Left: Artist Image (use object-cover and aspect-[3/4]). Right: Short Bio text + "Read More" button linking to /about.
+Discography Grid: A responsive grid-cols-1 md:grid-cols-2 lg:grid-cols-3. Each card must have a hover-scale animation (whileHover={{ scale: 1.02 }}).
+3. The "Streaming Picker" Logic (Critical):
+Create a reusable <StreamingModal /> component using Framer Motion.
+Trigger: A "Listen" button on each Album Card passes that album's links object to the modal state.
+Modal UI: A centered overlay with a backdrop blur. It must list 6 buttons: Apple Music, Spotify, YouTube Music, Watch Video (YouTube), Audiomack, and Boomplay.
+Action: Each button must use target="_blank" and rel="noopener noreferrer".
+4. Animation Physics (The "Smooth" Vibe):
+Initial Load: Stagger children of the Hero section with a 0.2s delay.
+Scroll Behavior: Use framer-motion to fade-in sections when they are 20% in view. Use transition={{ duration: 0.8, ease: "easeOut" }}.
+Modal Transition: Use a type: "spring" transition with stiffness: 300 and damping: 30 for a snappy, premium feel.
+5. Placeholders & SEO:
+Use https://placehold.co for the Hero and https://placehold.co for Album covers.
+Add a layout.js metadata object: Title: "Voice ov Yola | Official Website", Description: "Official hub for the Adamawa-born artist, Voice ov Yola."
+Constraint: Do not use third-party "Smart Link" services like Linktree or Linkfire. Build the menu directly into the site for a seamless user experience.
