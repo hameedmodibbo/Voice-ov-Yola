@@ -8,6 +8,7 @@ const navLinks = [
   { name: "About", path: "/about" },
   { name: "Music", path: "/music" },
   { name: "Gallery", path: "/gallery" },
+  { name: "Booking", path: "/about#booking" },
 ];
 
 export function Navbar() {
